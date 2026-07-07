@@ -176,6 +176,8 @@ main > section { border-top: 1px solid var(--line); }
 /* italic-colour emphasis — the single signature heading device */
 h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 .section--dark h2 em, .section--brand h2 em, .hero-title em { color: var(--honey); }
+/* WCAG AA: raw --brand falls below 3:1 on the deeper cream tints (Menu/Visit) — use --brand-dark there */
+.menu h2 em, .visit h2 em { color: var(--brand-dark); }
 
 /* ---------- buttons ---------- */
 .btn {
