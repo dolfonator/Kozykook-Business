@@ -586,6 +586,8 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 .review-proof { display: flex; align-items: center; justify-content: center; gap: .5rem; flex-wrap: wrap; margin: var(--space-7) 0 0; font-weight: 600; color: #e7ddd0; }
 .review-proof .ic { width: 1.1rem; height: 1.1rem; color: var(--honey); }
 .review-proof a { color: #fff; text-decoration: underline; }
+/* teaser-demo mode: fabricated-review disclaimer, light-on-dark to match section--dark */
+.reviews-disclaimer { text-align: center; font-size: .82rem; color: #e7ddd0; opacity: .8; margin: var(--space-5) 0 0; }
 
 /* ---------- Starter-tier responsive ---------- */
 @media (max-width: 900px) {
