@@ -11,13 +11,18 @@
 <title>Kozykook Diner &amp; Bar — Korean Fried Chicken Menu in Katipunan, Quezon City</title>
 <meta name="description" content="Kozykook Diner &amp; Bar — the koziest Korean diner + bar in Katipunan, Loyola Heights. See our full menu of boneless Korean fried chicken, rice meals &amp; Korean bites. Dine-in, takeout &amp; foodpanda delivery.">
 <meta name="theme-color" content="#E95C00">
-<link rel="canonical" href="https://kozykook.com/">
+<link rel="canonical" href="https://kozykook.vercel.app/">
 
-<!-- Paid build: indexed by design (this is a deliverable that should rank).    -->
-<!-- If you deploy this to a PUBLIC staging URL to pitch a prospect BEFORE      -->
-<!-- payment, uncomment the next line to hide it from Google, then REMOVE it    -->
-<!-- again at go-live so the client's paid site can be indexed.                 -->
-<!-- <meta name="robots" content="noindex, nofollow"> -->
+<!-- ================= DEMO INDEXING TOGGLE ================= -->
+<!-- CURRENT ROLE: teaser-demo (not the live paid build). Hidden from Google    -->
+<!-- (duplicate-content + client-brand-on-your-subdomain risk). robots.txt is   -->
+<!-- kept as "Allow" on purpose so Google can crawl this page and SEE the       -->
+<!-- noindex below — do NOT "Disallow" in robots.txt (blocking the crawl can    -->
+<!-- leave the URL indexed anyway). WHEN THE PAID BUILD RESUMES: delete the      -->
+<!-- noindex line below (indexed by design), set the real Formspree ID, and      -->
+<!-- remove the demo-mode form intercept in script.js.                          -->
+<meta name="robots" content="noindex, nofollow">
+<!-- ======================================================== -->
 
 <!-- Open Graph / social cards -->
 <meta property="og:type" content="restaurant">
@@ -25,15 +30,15 @@
 <meta property="og:locale" content="en_PH">
 <meta property="og:title" content="Kozykook Diner &amp; Bar — Korean Fried Chicken in Katipunan">
 <meta property="og:description" content="The koziest Korean diner + bar in town. Full menu of Korean fried chicken, rice meals &amp; Korean bites on Katipunan Ave.">
-<meta property="og:image" content="https://kozykook.com/assets/og-image.jpg">
+<meta property="og:image" content="https://kozykook.vercel.app/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kozykook Diner &amp; Bar — Korean fried chicken in Katipunan, Quezon City">
-<meta property="og:url" content="https://kozykook.com/">
+<meta property="og:url" content="https://kozykook.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kozykook Diner &amp; Bar — Korean Fried Chicken in Katipunan">
 <meta name="twitter:description" content="The koziest Korean diner + bar in town. Korean fried chicken, rice meals &amp; Korean bites on Katipunan Ave.">
-<meta name="twitter:image" content="https://kozykook.com/assets/og-image.jpg">
+<meta name="twitter:image" content="https://kozykook.vercel.app/assets/og-image.jpg">
 
 <!-- Favicons -->
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -57,10 +62,10 @@
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "Kozykook Diner & Bar",
-  "image": "https://kozykook.com/assets/kozykook-storefront.jpg",
-  "@id": "https://kozykook.com/",
-  "url": "https://kozykook.com/",
-  "hasMenu": "https://kozykook.com/#menu",
+  "image": "https://kozykook.vercel.app/assets/kozykook-storefront.jpg",
+  "@id": "https://kozykook.vercel.app/",
+  "url": "https://kozykook.vercel.app/",
+  "hasMenu": "https://kozykook.vercel.app/#menu",
   "telephone": "+63 915 065 3588",
   "email": "kozykook@gmail.com",
   "priceRange": "₱₱",
@@ -91,6 +96,10 @@
 
 <body>
 <a class="skip-link" href="#menu">Skip to menu</a>
+
+<div class="demo-banner" role="note">
+  Unofficial concept demo by Tristan D. — not affiliated with or endorsed by Kozykook. Created for presentation; not an official page.
+</div>
 
 <!-- ============================================================= -->
 <!-- ICON SPRITE — one cohesive 24px line-icon set (no emoji)       -->
@@ -428,8 +437,8 @@
          https://formspree.io  (Dashboard → New form → copy the ID after /f/).
          Until that's set, submissions will not be delivered. -->
     <form name="inquiry" method="POST" action="https://formspree.io/f/YOUR_FORM_ID" class="book-form reveal">
-      <input type="hidden" name="_subject" value="New inquiry from kozykook.com">
-      <input type="hidden" name="_next" value="https://kozykook.com/thanks.html">
+      <input type="hidden" name="_subject" value="New inquiry from kozykook.vercel.app">
+      <input type="hidden" name="_next" value="https://kozykook.vercel.app/thanks.html">
       <p class="hp"><label>Don't fill this out: <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 
       <div class="field">
@@ -498,7 +507,7 @@
   </div>
   <div class="container footer-legal">
     <p>299 Katipunan Ave., Loyola Heights, Quezon City · +63 915 065 3588</p>
-    <p class="muted">© <span id="year">2026</span> Kozykook Diner &amp; Bar. All rights reserved. Some photos may be AI-enhanced or generated; all images used are confirmed properly licensed for commercial use.</p>
+    <p class="muted">Concept demo © <span id="year">2026</span> Tristan D. Not an official Kozykook page. AI-generated images are placeholders for demo-use only, and do not reflect actual products or services.</p>
   </div>
 </footer>
 

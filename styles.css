@@ -202,10 +202,22 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 .link-quiet { font-family: var(--font-head); font-weight: 600; color: var(--brand-deep); text-decoration: underline; text-underline-offset: 3px; }
 
 /* =================================================================
+   Concept-demo disclaimer bar — sticky above the fixed header; JS sets
+   --demo-banner-h so the header (position: fixed) offsets below it.
+   ================================================================= */
+.demo-banner{
+  position: sticky; top: 0; z-index: 1000;
+  background: var(--espresso); color: #fff;
+  font: 500 .82rem/1.4 var(--font-body);
+  text-align: center; padding: .5rem 1rem;
+  letter-spacing: .01em;
+}
+
+/* =================================================================
    HEADER / NAV — fixed; transparent over the hero, solid on scroll.
    ================================================================= */
 .site-header {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  position: fixed; top: var(--demo-banner-h, 0px); left: 0; right: 0; z-index: 50;
   background: transparent; border-bottom: 1px solid transparent;
   transition: background .3s ease, box-shadow .3s ease, border-color .3s ease;
 }

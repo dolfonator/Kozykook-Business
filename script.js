@@ -38,6 +38,30 @@
     });
   }
 
+  /* ---- demo banner offset (keeps the fixed header below the sticky
+     "unofficial concept demo" bar; height varies with text wrap) ---- */
+  var demoBanner = document.querySelector(".demo-banner");
+  if (demoBanner) {
+    var syncBannerH = function () {
+      document.documentElement.style.setProperty("--demo-banner-h", demoBanner.offsetHeight + "px");
+    };
+    syncBannerH();
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(syncBannerH).observe(demoBanner);
+    } else {
+      window.addEventListener("resize", syncBannerH, { passive: true });
+    }
+  }
+
+  /* ---- teaser-demo mode: no backend; remove this block + set real Formspree ID when the paid build resumes ---- */
+  var inquiryForm = document.querySelector('form[name="inquiry"]');
+  if (inquiryForm) {
+    inquiryForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      window.location.href = "/thanks.html";
+    });
+  }
+
   /* ---- header scroll state (transparent over hero → solid) ----
      Depends on the fixed .site-header and #hero existing; if #hero is
      missing it falls back to an 80px trigger. Math.max(40, …) guards a

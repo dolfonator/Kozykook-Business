@@ -1,5 +1,15 @@
 # Package B Build Template — Clone & Swap Guide
 
+> **⚠️ CURRENT ROLE (July 7, 2026): TEASER-DEMO.** This folder is presently serving as a second, richer
+> static demo (shown live in the first client meeting), **not** the live paid build. In this mode:
+> `noindex` is **active** (`index.html` robots meta), and the inquiry form is **intercepted in `script.js`**
+> (demo-mode: `preventDefault()` → redirect to `/thanks.html`, no backend call). The Formspree `action` is
+> left as-is (`YOUR_FORM_ID`) so re-enabling is trivial.
+> **To resume the paid Business build, revert three things:** (1) delete the `<meta name="robots"
+> content="noindex, nofollow">` line in `index.html`; (2) delete the "teaser-demo mode" submit-intercept
+> block in `script.js`; (3) set the real Formspree ID in the form `action`. (Footer/banner also carry the
+> concept-demo framing — swap back to Kozykook branding at go-live.)
+>
 > **DDM Tier: PACKAGE B — BUSINESS (₱15,000–30,000 one-time)**
 > This is the paid Package B deliverable. It contains everything in Package A (Kozykook-Starter) plus: a full on-site menu with prices, a photo gallery section, and a customer reviews/testimonials section. It is the natural upsell when a client wants more than a single brand page — they want their full content on-site, not routed to foodpanda.
 >
