@@ -162,7 +162,7 @@ Identical palette to Kozykook Demo. The palette is a committed restaurant palett
 
 **The Specific Voice Rule.** Type must carry concrete restaurant information before style — a beautiful menu heading with a vague description is a failure. Menu item descriptions should read like something a server would actually say.
 
-**The Price Is Not Decoration Rule.** Menu prices (`.mi-price`, Action Orange, bold Hanken Grotesk) must always be real typographic elements aligned to a dotted leader — never squeezed, wrapped awkwardly, or visually deprioritized relative to the item name.
+**The Price Is Not Decoration Rule.** Menu prices (`.mi-price`, Action Orange, bold Hanken Grotesk) must always be real typographic elements aligned to a dotted leader — never squeezed, wrapped awkwardly, or visually deprioritized relative to the item name. Note: Hanken Grotesk's ₱ (U+20B1) glyph renders as a thin-slashed "P"; a codepoint-scoped `@font-face` shim ("PesoFix", prepended to `--font-head`/`--font-body`) maps only ₱ to a system font that draws it correctly. Keep that shim if the font stack changes.
 
 ## 4. Elevation
 
@@ -206,6 +206,13 @@ Same as Demo: full-pill actions (`999px`) with bold Hanken Grotesk labels, Actio
 - **Placement:** Live on an Espresso Room dark section, giving testimonials the same evening-bar depth as Flavors.
 - **Structure:** Espresso Panel card (`.review-card`), Honey star row, a body-weight blockquote in warm off-white, and a bold figcaption with a Honey-colored qualifier (e.g. "· placeholder").
 - **Credibility rule:** Every review card in this teaser-demo state must keep the "· placeholder" qualifier and the below-grid disclaimer visible — the tactile presentation should never be mistaken for a claim that these are real reviews. Swap in real quotes at go-live; keep the same card treatment.
+
+### Tier Badge (Business-only marker)
+- **Purpose:** The on-page cue that names *why* the Menu, Gallery, and Reviews sections exist — the paid step-up over the free Demo. It's the artifact's own voice for the Starter→Business comparison, so the page still reads as an upgrade when forwarded without the live pitch.
+- **Structure:** A small pill (`.tier-badge`, `999px`) with the `#i-sparkle` icon + "Business-tier exclusive" in tracked-caps Hanken Grotesk. Light-section variant: Deep Orange text on Orange Wash with an inset Deep-Orange hairline; dark-section variant (Reviews): Honey-cream text on a translucent Honey fill with a Honey hairline.
+- **Placement:** First child of the section head on exactly the three upsell sections (Menu 03, Gallery 04, Reviews 05), above the quiet numeral. **The repetition is deliberate and bounded** — it is the marker of the tier, not a decorative eyebrow, and must never spread to the free-tier sections (About/Flavors/Visit/Book).
+
+**The Tier Badge Is a System Marker, Not an Eyebrow Rule.** It may appear only on the paid-differentiator sections. Putting it on every section would turn it back into the tracked-caps eyebrow trope the object-header system was built to avoid.
 
 ### Chips
 Same as Demo: pill tags, transparent background, Soft Ink text, Rice-Paper Line border. Used for dine-in/takeout/booking qualifiers.
