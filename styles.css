@@ -153,6 +153,7 @@ main > section { border-top: 1px solid var(--line); }
 .section-head .section-num { margin-inline: auto; }
 /* keep the numeral at a consistent quiet presence as the warm bands deepen */
 .menu .section-num { opacity: .46; }
+.gallery .section-num { opacity: .42; }
 .visit .section-num { opacity: .56; }
 .section--dark .section-num { color: var(--honey); opacity: .34; }
 .book-copy .section-num { color: var(--honey); opacity: .36; }
@@ -369,6 +370,55 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 
 /* ---------- flavors (DARK section) ---------- */
 .section--dark { background: var(--espresso); color: #f3e7da; }
+
+/* Object headers keep numbered wayfinding while breaking the repeated
+   eyebrow+rule scaffold. Each section pairs the numeral with its own artifact. */
+.flavors-head,
+.gallery-head,
+.reviews-head,
+.visit-head {
+  max-width: 640px;
+  margin: 0 auto var(--head-gap);
+  text-align: center;
+}
+.flavors-head .section-num,
+.gallery-head .section-num,
+.reviews-head .section-num,
+.visit-head .section-num {
+  margin-bottom: .55rem;
+}
+.flavors-head h2,
+.gallery-head h2,
+.reviews-head h2,
+.visit-head h2 {
+  margin-bottom: 0;
+}
+.flavors-lead,
+.reviews-lead {
+  color: #e7ddd0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 56ch;
+  margin: 1.1rem auto 0;
+}
+.gallery-lead,
+.visit-lead {
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 56ch;
+  margin: 1.1rem auto 0;
+}
+
+.flavors-head .flavor-preview { margin-bottom: 1.1rem; }
+.flavor-preview { display: flex; justify-content: center; gap: .55rem; margin-bottom: 1.3rem; }
+.flavor-dot { width: 13px; height: 13px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(20,13,8,.4); }
+.flavor-dot--original  { background: radial-gradient(circle at 32% 28%, #FBD79A, #C97A2B 82%); }
+.flavor-dot--soy       { background: radial-gradient(circle at 32% 28%, #D9AE6C, #6B4423 82%); }
+.flavor-dot--yangnyeom { background: radial-gradient(circle at 32% 28%, #F27A44, #A11C0B 82%); }
+.flavor-dot--buffalo   { background: radial-gradient(circle at 32% 28%, #E08556, #7A2810 82%); }
+.flavor-dot--cheese    { background: radial-gradient(circle at 32% 28%, #FBF0CB, #E3C36B 82%); }
+
 .flavor-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: var(--gap); }
 .flavor-card {
   background: var(--espresso-2); border: 1px solid var(--line-dark); border-radius: var(--radius);
@@ -378,6 +428,20 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 .flavor-card:hover { transform: translateY(-4px); border-color: rgba(244,169,60,.5); }
 .flavor-card h3 { color: #fff; margin-bottom: .35em; }
 .flavor-card p { font-size: .92rem; color: #c8b9a9; margin: 0; line-height: 1.5; }
+
+.flavor-swatch {
+  display: block;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 1.1rem;
+  border-radius: 42% 58% 60% 40% / 45% 45% 55% 55%;
+  box-shadow: inset 0 -6px 10px rgba(0,0,0,.22), 0 6px 14px rgba(0,0,0,.3);
+}
+.flavor-swatch--original  { background: radial-gradient(circle at 32% 26%, #FBD79A, #C97A2B 82%); }
+.flavor-swatch--soy       { background: radial-gradient(circle at 32% 26%, #D9AE6C, #6B4423 82%); }
+.flavor-swatch--yangnyeom { background: radial-gradient(circle at 32% 26%, #F27A44, #A11C0B 82%); }
+.flavor-swatch--buffalo   { background: radial-gradient(circle at 32% 26%, #E08556, #7A2810 82%); }
+.flavor-swatch--cheese    { background: radial-gradient(circle at 32% 26%, #FBF0CB, #E3C36B 82%); }
 
 /* ---------- menu ---------- */
 .menu { background: var(--cream-2); }
@@ -396,6 +460,13 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 
 /* ---------- visit ---------- */
 .visit { background: var(--cream-3); }
+.section-anchor {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; margin-bottom: 1.2rem;
+  border-radius: 50%; background: var(--brand-tint); color: var(--brand-dark);
+  box-shadow: 0 0 0 6px rgba(233,92,0,.08);
+}
+.section-anchor .ic { width: 1.5rem; height: 1.5rem; }
 .visit-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: var(--gap); align-items: stretch; }
 .visit-card {
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
@@ -565,6 +636,29 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 
 /* ---------- gallery ---------- */
 .gallery { background: var(--cream); }
+.gallery-preview {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 56px);
+  gap: .45rem;
+  margin-bottom: 1.15rem;
+  padding: .4rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,.62);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.gallery-preview-tile {
+  display: block;
+  width: 56px;
+  height: 38px;
+  border-radius: 999px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1px rgba(32,22,15,.08);
+}
+.gallery-preview-tile--storefront { background-image: url("/assets/kozykook-storefront.jpg"); }
+.gallery-preview-tile--duo { background-image: url("/assets/kozykook-duo-deal-chicken.jpg"); }
+.gallery-preview-tile--solo { background-image: url("/assets/kozykook-solo-meal-chicken.jpg"); }
 .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); }
 .gallery-item { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .5s ease; }
@@ -576,6 +670,20 @@ h2 em, .hero-title em { font-style: italic; color: var(--brand); }
 .gallery-cta:focus-visible { outline: 3px solid var(--honey); outline-offset: 3px; }
 
 /* ---------- reviews (DARK section) ---------- */
+.review-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .22rem;
+  margin-bottom: 1.15rem;
+  padding: .65rem 1rem;
+  border-radius: 999px;
+  color: var(--honey);
+  background: var(--espresso-2);
+  border: 1px solid rgba(244,169,60,.22);
+  box-shadow: var(--shadow-dark);
+}
+.review-mark .ic { width: 1.05rem; height: 1.05rem; }
 .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
 .review-card { background: var(--espresso-2); border: 1px solid var(--line-dark); border-radius: var(--radius); padding: var(--space-6); display: flex; flex-direction: column; gap: .9rem; }
 .review-stars { display: flex; gap: .12rem; color: var(--honey); }
